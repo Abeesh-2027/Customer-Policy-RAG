@@ -1,0 +1,221 @@
+# Customer Policy RAG
+
+A document-based Question Answering System built using **Python, LangChain, Google Gemini, and ChromaDB**.
+
+## 1. Problem Statement
+
+Traditional Large Language Models (LLMs) can generate incorrect or irrelevant answers when they lack access to specific information.
+
+This project solves that problem by implementing **Retrieval-Augmented Generation (RAG)**, allowing an LLM to answer questions using information retrieved from a customer policy document.
+
+The system loads a document, adds metadata, splits it into chunks, generates embeddings, and stores them in a persistent vector database. When a user asks a question, the system retrieves relevant information using Maximal Marginal Relevance (MMR) and generates a context-based answer using Google Gemini.
+
+The application supports **interactive question answering through the terminal**, allowing users to ask multiple questions without restarting the program.
+
+If the answer is not available in the retrieved context, the model is instructed to respond with "I don't know."
+
+## 2. Technologies Used
+
+- **Python** – Core programming language
+- **LangChain** – RAG pipeline orchestration
+- **LangChain Community** – Document loading using TextLoader
+- **LangChain Text Splitters** – Text chunking
+- **LangChain Google GenAI** – Google Gemini integration
+- **Google Gemini API** – LLM answer generation
+- **Gemini Embeddings** – Text embedding generation
+- **ChromaDB** – Persistent vector database
+- **MMR (Maximal Marginal Relevance)** – Relevant and diverse retrieval
+- **python-dotenv** – Environment variable management
+
+## 3. Project Architecture
+
+```text
+         Customer Policy Document
+                   |
+                   v
+              Text Loader
+                   |
+                   v
+           Metadata Addition
+                   |
+                   v
+             Text Splitter
+                   |
+                   v
+           Gemini Embeddings
+                   |
+                   v
+               ChromaDB
+          (Persistent Storage)
+                   |
+                   v
+             User Query
+                   |
+                   v
+             MMR Search
+                   |
+                   v
+          Retrieved Context
+                   |
+                   v
+            Prompt Creation
+                   |
+                   v
+       Gemini 3.5 Flash Lite
+                   |
+                   v
+            Final Answer
+                   |
+                   v
+          Terminal Output
+                   |
+                   v
+         Next User Question
+```
+
+## 4. Features
+
+- Load customer policy documents using LangChain.
+- Add custom metadata to documents.
+- Split documents into smaller chunks using Recursive Character Text Splitter.
+- Generate embeddings using Google Gemini.
+- Store document embeddings in ChromaDB.
+- Persist vector embeddings locally for reuse.
+- Perform semantic similarity search.
+- Retrieve relevant and diverse chunks using MMR.
+- Accept questions dynamically through terminal input.
+- Support continuous question answering using a loop.
+- Generate answers using retrieved document context.
+- Reduce hallucinations through context-based prompting.
+- Instruct the model to abstain when information is unavailable.
+- Extract and display clean text responses from Gemini.
+- Exit the application using the `exit` or `quit` command.
+
+## 5. Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Customer-Policy-RAG.git
+```
+
+```bash
+cd Customer-Policy-RAG
+```
+
+### Step 2: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Configure Google AI Studio API Key
+
+Get your API key from:
+
+https://aistudio.google.com/apikey
+
+Create a `.env` file in the project root:
+
+```env
+GOOGLE_API_KEY=your_google_api_key_here
+```
+
+### Step 5: Add the Document
+
+Place the customer policy document inside the `data` directory:
+
+```text
+data/Customer_Policy_Guide.txt
+```
+
+### Step 6: Run the Application
+
+```bash
+python app.py
+```
+
+## 6. Example
+
+**Application Startup:**
+
+```text
+ABC Corp Policy Assistant
+Ask questions about customer policies.
+Type 'exit' to quit.
+```
+
+**User Question:**
+
+```text
+User: Can you share the payment policy?
+```
+
+**Assistant Response:**
+
+```text
+ABC Corp accepts credit cards, debit cards, UPI payments,
+net banking, and supported digital wallets.
+
+All payments must be completed through the official
+payment portal.
+
+Customers receive a payment confirmation email after
+a successful transaction.
+```
+
+**Another Question:**
+
+```text
+User: What is the refund policy?
+```
+
+The system retrieves relevant document chunks and generates an answer based on the available context.
+
+**Exit Application:**
+
+```text
+User: exit
+Assistant: Goodbye!
+```
+
+*Answers are generated by Google Gemini using the context retrieved from the customer policy document.*
+
+## 7. Future Improvements
+
+- Support PDF and DOCX document uploads.
+- Allow users to upload their own documents.
+- Build a frontend using HTML, CSS, and JavaScript.
+- Develop a FastAPI backend.
+- Add source citations to generated answers.
+- Improve strict abstention using evidence sufficiency checks.
+- Implement BM25 keyword retrieval.
+- Introduce hybrid search using vector retrieval and BM25.
+- Add Reciprocal Rank Fusion (RRF).
+- Implement cross-encoder reranking.
+- Evaluate retrieval and answer quality using RAGAS.
+- Add conversation history for contextual follow-up questions.
+- Add Docker support.
+- Deploy the application.
+
+## ⭐ If you like this project, give it a star!
+
+If you find this project useful or interesting, please consider giving this repository a ⭐ on GitHub.
+
+Your support and feedback are appreciated!
+
+---
+
+**Built with Python, LangChain, Google Gemini, and ChromaDB.**

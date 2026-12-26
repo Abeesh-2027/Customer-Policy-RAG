@@ -1,0 +1,190 @@
+ABC Corp – Customer Policy Guide
+
+1. Company Overview
+
+ABC Corp is a technology company that provides software products and digital services to customers. Our goal is to deliver reliable products, transparent pricing, and excellent customer support.
+
+This policy guide explains the company's payment, refund, subscription, cancellation, and customer support policies.
+
+2. Payment Policy
+
+ABC Corp accepts the following payment methods:
+
+- Credit cards
+- Debit cards
+- UPI payments
+- Net banking
+- Digital wallets supported by our payment gateway
+
+All payments must be completed through the official ABC Corp payment portal.
+
+Customers receive a payment confirmation email after a successful transaction.
+
+If a payment fails, customers should check their bank account and payment status before attempting another transaction.
+
+If money has been deducted but the order status remains pending, customers should contact customer support with their transaction ID.
+
+ABC Corp does not request customer banking passwords, card PINs, or OTPs through email or phone calls.
+
+3. Subscription Policy
+
+ABC Corp offers monthly and yearly subscription plans.
+
+Monthly Subscription
+
+The monthly subscription costs ₹499 per month.
+
+Customers receive access to all standard features included in their selected plan.
+
+Monthly subscriptions automatically renew at the end of each billing period unless cancelled before the renewal date.
+
+Yearly Subscription
+
+The yearly subscription costs ₹4,999 per year.
+
+Customers receive access to standard subscription features for twelve months.
+
+Yearly subscriptions automatically renew unless the customer cancels before the renewal date.
+
+Subscription prices may change in the future. Existing customers will be notified before applicable pricing changes take effect.
+
+4. Refund Policy
+
+ABC Corp allows customers to request a refund within seven calendar days of their initial subscription purchase.
+
+Refund eligibility is subject to the following conditions:
+
+- The refund request must be submitted within seven calendar days of the original purchase.
+- The customer must provide a valid transaction ID.
+- Refund requests must be submitted through the official customer support channel.
+- Promotional purchases and special discounted offers may have different refund conditions if those conditions were disclosed at purchase.
+
+Approved refunds are processed within five to seven business days.
+
+The actual time taken for the refund to appear in the customer's bank account may depend on the payment provider.
+
+Renewal payments are not automatically eligible for refunds under the initial purchase refund policy.
+
+5. Cancellation Policy
+
+Customers can cancel their subscriptions through their account dashboard.
+
+After cancellation, the subscription remains active until the end of the current paid billing period.
+
+Customers will not be charged for future subscription renewals after successful cancellation.
+
+Cancellation does not automatically generate a refund.
+
+Customers who believe they are eligible for a refund must submit a separate refund request.
+
+6. Customer Support Policy
+
+ABC Corp customer support is available Monday through Friday.
+
+Support operating hours are 9:00 AM to 6:00 PM Indian Standard Time.
+
+Customers can contact support through:
+
+- Email: support@abccorp.example
+- Website: https://support.abccorp.example
+- Customer dashboard support ticket system
+
+The standard response time for customer support tickets is within 24 business hours.
+
+Billing disputes and payment-related issues may require additional investigation.
+
+Customers should include their registered email address, transaction ID, and a description of the issue when submitting a support request.
+
+7. Account Security Policy
+
+Customers are responsible for maintaining the security of their account credentials.
+
+ABC Corp recommends using strong passwords and enabling multi-factor authentication whenever available.
+
+Customers should never share their passwords or verification codes with anyone.
+
+If a customer suspects unauthorized access to their account, they should immediately reset their password and contact customer support.
+
+ABC Corp may temporarily restrict an account when suspicious activity is detected to protect customer information.
+
+8. Data Privacy Policy
+
+ABC Corp collects customer information required to provide its products and services.
+
+Customer information may include:
+
+- Name
+- Email address
+- Account information
+- Payment transaction references
+- Product usage information
+
+ABC Corp uses customer information to provide services, process transactions, improve products, and deliver customer support.
+
+Customer payment card details are handled through authorized payment providers.
+
+ABC Corp does not sell customer personal information to third parties.
+
+Customers may contact support to request information about their personal data or available account deletion procedures.
+
+9. Delivery Policy
+
+Digital products and subscriptions are delivered electronically.
+
+After successful payment, customers receive access to the purchased product through their registered account.
+
+Access is generally activated within a few minutes of successful payment confirmation.
+
+If access is not activated within 30 minutes, customers should contact support with their transaction ID.
+
+ABC Corp does not provide physical shipping for digital subscriptions.
+
+10. Frequently Asked Questions
+
+How much does the monthly subscription cost?
+
+The monthly subscription costs ₹499.
+
+How much does the yearly subscription cost?
+
+The yearly subscription costs ₹4,999.
+
+Can I request a refund?
+
+Customers may request a refund within seven calendar days of their initial subscription purchase, subject to the refund policy conditions.
+
+How long does a refund take?
+
+Approved refunds are processed within five to seven business days.
+
+Can I cancel my subscription?
+
+Yes. Customers can cancel their subscriptions through their account dashboard.
+
+Will I lose access immediately after cancellation?
+
+No. Access remains active until the end of the current paid billing period.
+
+What should I do if my payment fails?
+
+Check your payment status and bank account. If money was deducted but the order remains pending, contact support with your transaction ID.
+
+What are customer support operating hours?
+
+Customer support is available Monday through Friday, from 9:00 AM to 6:00 PM IST.
+
+How can I contact customer support?
+
+Customers can email support@abccorp.example or submit a ticket through the customer dashboard.
+
+Does ABC Corp sell customer data?
+
+No. ABC Corp does not sell customer personal information to third parties.
+
+11. Policy Disclaimer
+
+This document is a fictional sample customer policy guide created for testing and educational purposes.
+
+It does not represent the actual policies of any real company.
+
+All policy details, prices, email addresses, and service conditions are illustrative.
